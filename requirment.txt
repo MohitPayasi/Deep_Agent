@@ -1,0 +1,6 @@
+langchain
+langgraph
+deepagents
+pydantic
+langchain-groq
+ipykernel
