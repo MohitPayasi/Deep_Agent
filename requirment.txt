@@ -1,6 +1,9 @@
 langchain
+python-dotenv
 langgraph
 deepagents
 pydantic
 langchain-groq
 ipykernel
+tavily-python
+
